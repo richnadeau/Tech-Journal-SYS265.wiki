@@ -18,4 +18,4 @@ To do this you need to first install cockpit dashboard onto your VM that your bi
 Then proceed to go to the CentOs box would like to monitor repeat the first 5 lines of code on this page on that machine.
 
 Go back to the web GUI (you may have to login again after restarting the service)
-Go to the Dashboard and add server button (will look like plus sign) and add your linux box so you can monitor it.
+Go to the Dashboard and add server button (will look like a plus sign) and add your other CentOS box so you can monitor/manage it.
