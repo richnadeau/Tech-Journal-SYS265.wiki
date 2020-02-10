@@ -1,8 +1,13 @@
 Start off by installing and allowing service through the firewall.
+
 #sudo yum install cockpit -y
+
 #sudo firewall-cmd --add-service=cockpit --permanent
+
 #sudo firewall-cmd --reload
+
 #systemctl enable cockpit
+
 #systemctl start cockpit
 
 navigate to wks01 and go to browser and type in test-yourname:9090 (this will make it run on port 9090 where cockpit is running)
