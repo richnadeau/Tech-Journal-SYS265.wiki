@@ -3,25 +3,25 @@ Edit the file with vi or nano: /etc/netplan/50-cloud-init.yaml
 **Example Syntax -**
 ______________________________________________________________________
 
-network:
+     network:
 
-     ethernets:
+          ethernets:
 
-          <net_adapter_name>:
+                <net_adapter_name>:
 
-               dhcp4: (yes/no)
+                    dhcp4: (yes/no)
 
-               addresses: (ip address)
+                    addresses: (ip address)
 
-               gateway4: (gateway ip)
+                    gateway4: (gateway ip)
 
-               nameservers:
+                    nameservers:
 
-                    search: (domain name)
+                         search: (domain name)
 
-                    addresses: (dns ip(s))
+                         addresses: (dns ip(s))
 
-     version: 2
+          version: 2
 
 _______________________________________________________________________
 
