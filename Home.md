@@ -15,3 +15,5 @@ Welcome to the Tech-Journal-SYS265 wiki!
 [Powershell Commands](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/Powershell-Commands)
 
 [Sconfig on Server Core](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/Sconfig-on-Server-Core)
+
+[Create a New Page](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/_new)
