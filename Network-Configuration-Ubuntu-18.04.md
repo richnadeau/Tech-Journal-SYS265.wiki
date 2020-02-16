@@ -4,6 +4,7 @@ Edit the file with vi or nano: /etc/netplan/50-cloud-init.yaml
 ______________________________________________________________________
 
 network:
+
      ethernets:
 
           <net_adapter_name>:
@@ -21,6 +22,7 @@ network:
                     addresses: (dns ip(s))
 
      version: 2
+
 _______________________________________________________________________
 
 When done, sudo apply netplan to apply these settings to ubuntu.
