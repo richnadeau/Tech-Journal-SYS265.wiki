@@ -4,7 +4,6 @@ Edit the file with vi or nano: /etc/netplan/50-cloud-init.yaml
 ______________________________________________________________________
 
 network:
-
      ethernets:
 
           <net_adapter_name>:
