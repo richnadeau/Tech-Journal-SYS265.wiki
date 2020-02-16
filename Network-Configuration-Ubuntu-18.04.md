@@ -2,6 +2,7 @@ Edit the file with vi or nano: /etc/netplan/50-cloud-init.yaml
 
 **Example Syntax -**
 ______________________________________________________________________
+
 network:
 
      ethernets:
