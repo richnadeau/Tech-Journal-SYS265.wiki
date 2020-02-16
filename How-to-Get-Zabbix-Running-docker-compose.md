@@ -4,6 +4,8 @@ Zabbix Docker-Compose Tutorial
 
 Make sure you have docker, docker-compose, and git all installed on your ubuntu.
 
+**Step by Step**
+
 1. In your user's home directory, Git clone Zabbix's docker-compose repository
 
 #git clone https://github.com/zabbix/zabbix-docker
