@@ -16,6 +16,6 @@ Welcome to the Tech-Journal-SYS265 wiki!
 
 [**Sconfig on Server Core**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/Sconfig-on-Server-Core)
 
-[**Zabbix Docker-Compose Tutorial**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/)
+[**Zabbix Docker-Compose Tutorial**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/How-to-Get-Zabbix-Running-docker-compose)
 
 [**Create a New Page**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/_new)
