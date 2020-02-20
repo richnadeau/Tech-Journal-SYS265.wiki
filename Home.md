@@ -18,6 +18,6 @@ Welcome to the Tech-Journal-SYS265 wiki!
 
 [**Zabbix Docker-Compose Tutorial**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/How-to-Get-Zabbix-Running-docker-compose)
 
-[**Bash Scripts Tips**]{https://github.com/richnadeau/Tech-Journal-SYS265/wiki/Bash-Script-Tips}
+[**Bash Scripts Tips**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/Bash-Script-Tips)
 
 [**Create a New Page**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/_new)
