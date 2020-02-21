@@ -15,6 +15,7 @@
 #git add <file_name>
 
 {TIP: Use Git add . to add everything that has been changed in directory}
+
 #git commit -m "<message about what is being uploaded>"
 
 #git push
