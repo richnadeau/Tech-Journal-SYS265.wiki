@@ -1,16 +1,16 @@
-How to get repository on any computer with git installed
+**How to get repository on any computer with git installed**
 
 #git clone <https_link>
 
 
-Git config email + username
+**Git config email + username**
 
 #git config --global user.email <email_for_repo>
 
 #git config --global user.name <username_for_repo>
 
 
-Git Push
+**Git Push**
 
 #git add <file_name>
 
@@ -19,6 +19,7 @@ Git Push
 
 #git push
 
-Git Pull
+
+**Git Pull**
 
 #git Pull
