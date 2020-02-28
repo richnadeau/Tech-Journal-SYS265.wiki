@@ -20,8 +20,8 @@ Welcome to the Tech-Journal-SYS265 wiki!
 
 [**Bash Scripts Tips**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/Bash-Script-Tips)
 
-[**Installing Ansible on Controller**]()
+[**Installing Ansible on Controller**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/Installing-Ansible-on-the-Controller)
 
-[**Setting up Windows for Ansible**]()
+[**Setting up Windows for Ansible**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/Preparing-Windows-for-Ansible)
 
 [**Create a New Page**](https://github.com/richnadeau/Tech-Journal-SYS265/wiki/_new)
