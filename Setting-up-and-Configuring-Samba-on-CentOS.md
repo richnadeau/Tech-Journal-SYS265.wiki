@@ -76,7 +76,7 @@
 
 #sudo vi /etc/samba/smb.conf
 
-**Here is what the config file should look like**
+**[Here is what your Samba Config File should look like!](https://github.com/richnadeau/Tech-Journal-SYS265/blob/master/Samba/smb.conf)**
 
 **Restart services**
 
