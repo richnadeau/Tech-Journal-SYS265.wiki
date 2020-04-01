@@ -89,6 +89,6 @@ sudo systemctl restart nmb.service
 
 sudo vi /etc/selinux/config
 
-**Here is what that config file should look like**
+**[Here is what that SELinux config file should look like](https://github.com/richnadeau/Tech-Journal-SYS265/blob/master/Samba/config)**
 
 Samba should now be working! Watch this demo video to see how you can acess the file shares you made on Windows!
