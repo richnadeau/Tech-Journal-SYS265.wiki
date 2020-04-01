@@ -24,37 +24,71 @@
 **Create directory structure for Samba**
 
 #sudo mkdir /samba
-Create new group for Samba
+
+**Create new group for Samba**
+
 #sudo groupadd sambashare 
-Set directory ownership
+
+**Set directory ownership**
+
 #sudo chgrp sambashare /samba
-Create a regular user for samba
+
+**Create a regular user for samba**
+
 #sudo useradd -M -d /samba/brady -s /usr/sbin/nologin -G sambashare brady
-Create home directory for user, and set ownership
+
+**Create home directory for user, and set ownership**
+
 #sudo mkdir /samba/brady
+
 #sudo chown brady:sambashare /samba/brady
+
 #sudo chmod 2770 /samba/josh
-Create password for new user
+
+**Create password for new user**
 #sudo smbpasswd -a brady
-Now, enable the Samba account
+
+**Now, enable the Samba account**
+
 #sudo smbpasswd -e brady
-Next, create admin account
+
+**Next, create admin account**
+
 #sudo useradd -M -d /samba/users -s /usr/sbin/nologin -G sambashare chara
-Set password for new account and enable user
+
+**Set password for new account and enable user**
+
 #sudo smbpasswd -a chara
+
 #sudo smbpasswd -e chara
-Create share directory
+
+**Create share directory**
+
 #sudo mkdir /samba/users
-Set ownership to your new admin account
+
+**Set ownership to your new admin account**
+
 #sudo chown chara:sambashare /samba/users
+
 #sudo chmod 2770 /samba/users
-Configure Samba Shares
+
+**Configure Samba Shares**
+
 #sudo vi /etc/samba/smb.conf
 
- Restart services
+**Here is what the config file should look like**
+
+**Restart services**
+
 sudo systemctl restart smb.service
+
 sudo systemctl restart nmb.service
 
 
-Disabling SELinux
+**Disabling SELinux**
+
 sudo vi /etc/selinux/config
+
+**Here is what that config file should look like**
+
+Samba should now be working! Watch this demo video to see how you can acess the file shares you made on Windows!
